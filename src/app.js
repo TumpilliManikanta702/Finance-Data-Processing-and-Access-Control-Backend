@@ -31,6 +31,12 @@ app.use(express.json());
 // parse urlencoded request body
 app.use(express.urlencoded({ extended: true }));
 
+app.get("/", (req, res) => { 
+  res.status(200).json({ 
+    message: "Finance Backend API is running 🚀" 
+  }); 
+});
+
 // sanitize request data
 // app.use(xss()); // Commented out due to Express 5 compatibility issue
 // app.use(mongoSanitize()); // Commented out due to Express 5 compatibility issue
